@@ -1,0 +1,8 @@
+-xc
+-std=c99
+-Wall
+-Wextra
+-Wshadow
+-Wno-unused-parameter
+-isystem
+third_party/cimgui
